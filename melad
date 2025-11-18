@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مصممة جرافيك & إدارة حسابات</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Tahoma', sans-serif;
+            background-color: #0a1a2f; /* كحلي */
+            color: #ffffff;
+        }
+
+        header {
+            padding: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #0d223d;
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: bold;
+            color: #ff8c32; /* أورنج */
+        }
+
+        nav a {
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 18px;
+            color: #ff8c32;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffd3a1;
+        }
+
+        /* هيرو */
+        .hero {
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            color: #ff8c32;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-top: 10px;
+            color: #dbe2eb;
+        }
+
+        .hero button {
+            margin-top: 25px;
+            padding: 14px 30px;
+            font-size: 18px;
+            background-color: #ff8c32;
+            border: none;
+            color: #0a1a2f;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .hero button:hover {
+            background-color: #ffa85c;
+        }
+
+        /* الخدمات */
+        .services {
+            padding: 60px 20px;
+            text-align: center;
+            background: #0d223d;
+        }
+
+        .services h2 {
+            color: #ff8c32;
+            margin-bottom: 30px;
+            font-size: 32px;
+        }
+
+        .service-box {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            padding: 20px;
+        }
+
+        .service {
+            background-color: #152a47;
+            padding: 25px;
+            border-radius: 12px;
+            transition: 0.3s;
+        }
+
+        .service:hover {
+            background-color: #1c355a;
+        }
+
+        .service h3 {
+            color: #ff8c32;
+            margin-bottom: 10px;
+        }
+
+        /* معرض الأعمال */
+        .portfolio {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .portfolio h2 {
+            color: #ff8c32;
+            margin-bottom: 40px;
+            font-size: 32px;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .project {
+            background-color: #152a47;
+            height: 200px;
+            border-radius: 12px;
+        }
+
+        footer {
+            padding: 25px;
+            text-align: center;
+            background: #0d223d;
+            margin-top: 40px;
+        }
+
+        footer p {
+            color: #ff8c32;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- الهيدر -->
+    <header>
+        <div class="logo">مصممة جرافيك</div>
+        <nav>
+            <a href="#services">الخدمات</a>
+            <a href="#portfolio">الأعمال</a>
+            <a href="#contact">تواصل</a>
+        </nav>
+    </header>
+
+    <!-- الهيرو -->
+    <section class="hero">
+        <h1>تصميمات إبداعية وإدارة احترافية لحسابات السوشيال ميديا</h1>
+        <p>أساعدك في تحسين هويّة مشروعك وصناعة محتوى جذاب يرفع حضور علامتك.</p>
+        <button onclick="location.href='https://wa.me/966000000000'">تواصل الآن</button>
+    </section>
+
+    <!-- الخدمات -->
+    <section class="services" id="services">
+        <h2>الخدمات</h2>
+
+        <div class="service-box">
+            <div class="service">
+                <h3>تصميم بوستات</h3>
+                <p>تصميمات متناسقة وقوية تعكس هويّة علامتك.</p>
+            </div>
+
+            <div class="service">
+                <h3>إدارة حسابات التواصل</h3>
+                <p>تنظيم المحتوى — كتابة — نشر — تقارير شهرية — رفع التفاعل.</p>
+            </div>
+
+            <div class="service">
+                <h3>تصميم هويات بسيطة</h3>
+                <p>شعارات + ألوان + نمط بصري احترافي.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- معرض الأعمال -->
+    <section class="portfolio" id="portfolio">
+        <h2>أعمال سابقة</h2>
+
+        <div class="projects">
+            <div class="project"></div>
+            <div class="project"></div>
+            <div class="project"></div>
+        </div>
+    </section>
+
+    <!-- الفوتر -->
+    <footer id="contact">
+        <p>للتواصل: واتساب – انستقرام – بريد إلكتروني</p>
+    </footer>
+
+</body>
+</html>
